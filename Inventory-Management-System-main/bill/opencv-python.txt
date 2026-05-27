@@ -1,0 +1,11 @@
+opencv-python
+cvzone
+pygetwindow
+tensorflow
+keras
+numpy
+pandas
+matplotlib
+scikit-learn
+seaborn
+h5py
